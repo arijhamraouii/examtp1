@@ -1,2 +1,3 @@
-2- Correction de bugs et optimisation du code pour améliorer les performances.
-3- Réalisation de tests unitaires et mise à jour de la documentation technique. 
+1-conception et implementation de nouvelles fonctionnalités selon less spécifications définies
+2-correction des bugs et optimisation du code pour ameliorer les performances
+3- Réalisation de tests unitaires et mise à jour de la documentation technique.
